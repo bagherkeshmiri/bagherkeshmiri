@@ -11,8 +11,6 @@
 <img src="https://komarev.com/ghpvc/?username=bagherkeshmiri&label=Profile%20views&color=brightgreen&style=flat" alt="bagherkeshmiri" /> 
 </p>
 
-- 🔭 I’m currently working on **Anardoni ios app store** [https://anardoni.com/ios](https://anardoni.com/ios)
-
 - 👨‍💻 All of my projects are available at [https://github.com/bagherkeshmiri](https://github.com/bagherkeshmiri)
 
 - 💬 Ask me about **Laravel and PHP**
